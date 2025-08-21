@@ -22,3 +22,6 @@ Array ('9', '41', '17', '37', '28')
 let numeros = ['9', '41', '17', '37', '28'];
 let mayor = Math.max(...numeros.map(Number));
 console.log(mayor);
+
+let mayoresA20 = numeros.filter(num => Number(num) > 20);
+console.log(mayoresA20);
